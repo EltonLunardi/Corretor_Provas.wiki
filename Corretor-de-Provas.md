@@ -96,6 +96,10 @@ Encapsulamento: Cada camada ou módulo possui sua própria interface de comunica
 
 Herança: As técnicas de processamento de imagem e reconhecimento óptico de caracteres são herdadas de bibliotecas externas, evitando a necessidade de reescrever esses componentes do zero
 
+Separei em dois arquivos separados, um somente para extração do gabarito e outro com a outra parte do código incluindo front e a parte da webcam:
+![image](https://user-images.githubusercontent.com/68795709/212998685-4924f26a-b62d-4365-9043-babb7499922a.png)
+
+
 ## Métricas do Código Fonte
 ### Tamanho
 Para medir o tamanho do código-fonte do sistema pelo LOC (Linhas de Código), é possível usar uma ferramenta de contagem de linhas de código, como o CLOC (Count Lines of Code) ou o SLOCCount. Essas ferramentas podem ser executadas a partir da linha de comando e fornecerão uma contagem precisa do número de linhas de código no seu projeto.
@@ -115,7 +119,9 @@ A partir do código-fonte, é possível inferir que o sistema de correção auto
 
 A teste pode ser feito utilizando diferentes tipos de imagens com gabaritos preenchidos, incluindo diferentes tipos de fontes, tamanhos e orientações, a fim de testar a robustez do sistema. Além disso, é importante testar o sistema em diferentes configurações de iluminação e com diferentes tipos de câmeras, a fim de garantir que ele funcione corretamente em vários cenários.
  
- O código também mostra que o sistema utiliza a biblioteca OpenCV para processamento de imagens e a biblioteca pickle para carregar os dados
+O código também mostra que o sistema utiliza a biblioteca OpenCV para processamento de imagens e a biblioteca pickle para carregar os dados.
+Alguns exemplos básicos de testes:
+![image](https://user-images.githubusercontent.com/68795709/212998321-170880ab-61ed-4a7a-a800-523409394041.png)
 
 ## Ferramentas e bibliotecas
 A partir do código apresentado, pode-se ver que foram utilizadas as bibliotecas OpenCV e pickle na fase de testes. A biblioteca OpenCV é utilizada para processamento de imagens, enquanto a biblioteca pickle é utilizada para carregar os dados.
