@@ -1,9 +1,5 @@
 <h1 align="center"> Corretor de Provas multipla escolha </h1>
 
-(logo)
-<h2 align="center"> Home </h2>
-Esse código é um sistema de correção de provas automatizado que utiliza a biblioteca OpenCV para processar imagens. Ele usa uma câmera conectada ao computador para ler a imagem da prova, extrai o gabarito da prova, identifica as respostas marcadas pelo aluno e compara com as respostas corretas pré-definidas. Ele desenha retângulos em volta das respostas marcadas e mostra a pontuação final com base no número de acertos e erros.
-
 <h2> Motivação </h2>
 O desenvolvimento de software de correção automatizada de provas é uma boa escolha pois, a correção de provas é uma tarefa cansativa e demorada, especialmente quando se trata de grandes quantidades de provas. Além disso, a correção manual pode ser suscetível a erros humanos e imprecisões. Com o uso de tecnologia, é possível automatizar esse processo e melhorar a precisão e velocidade da correção, além de diminuir a carga de trabalho para professores.Além disso, a correção automatizada também pode ajudar a garantir a isonomia na correção de provas, o que é fundamental para garantir que todos os alunos sejam avaliados de forma justa e imparcial.
 
