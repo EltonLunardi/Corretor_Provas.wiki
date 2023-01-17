@@ -63,6 +63,9 @@ Implantação: implantar o sistema em um ambiente de produção e colocá-lo em 
 Monitorar o desempenho: Monitorar o desempenho do sistema e tomar medidas para corrigir quaisquer problemas ou otimizar o desempenho.
 
 ## Análise e Projeto do Software
+User Case Diagram incial:
+![usercase](https://user-images.githubusercontent.com/68795709/212997777-e42492fa-982a-4ac1-bc56-624519a36979.jpeg)
+
 Projeto Arquitetural em Camadas:
 
 Camada de captura de imagem: essa camada é responsável por capturar a imagem da prova usando uma câmera conectada ao computador. Ela pode incluir bibliotecas de visão computacional para processar a imagem e extrair informações relevantes.
