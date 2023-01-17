@@ -1,1 +1,2 @@
-Welcome to the Corretor_Provas wiki!
+## Home
+Esse código é um sistema de correção de provas automatizado que utiliza a biblioteca OpenCV para processar imagens. Ele usa uma câmera conectada ao computador para ler a imagem da prova, extrai o gabarito da prova, identifica as respostas marcadas pelo aluno e compara com as respostas corretas pré-definidas. Ele desenha retângulos em volta das respostas marcadas e mostra a pontuação final com base no número de acertos e erros.
